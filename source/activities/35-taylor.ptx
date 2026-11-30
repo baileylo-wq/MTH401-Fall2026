@@ -54,7 +54,7 @@
         <task workspace="1in">
             <statement>
                 <p>
-                    You can factor out a `` <m>z</m> '' from <m>g(z)</m> to
+                    You can factor out a <q><m>z</m></q> from <m>g(z)</m> to
                     write <m>g(z)= zh(z)</m>.
                     What is <m>h(0)</m>?
                 </p>
@@ -69,7 +69,7 @@
                     Evaluate the contour integral
                     <md>
                         \oint_C \frac{1}{e^{3z} - 1}~dz = \oint_C\frac{1}{zh(z)}~dz = 
-  \oint_C \frac{1/h(z)}{z} = \ldots
+  \oint_C \frac{1/h(z)}{z} ~dz = \ldots
                     </md>
                 </p>
             </statement>
