@@ -2455,7 +2455,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "3.7. Taylor Series",
-  "body": " 3.7. Taylor Series  MTH 401   Here are four common Taylor series we will want to use: Note the last one is the geometric series, and holds only if . All work for complex numbers too!     We can get new power series from old ones. For instance, the Taylor series for , can be found using the series for above and setting .     What do you find for the Taylor series of ?      What is the Taylor series for ?      You can factor out a `` '' from to write . What is ?      Suppose that is the unit circle oriented in the counterclockwise direction. Evaluate the contour integral        If , then the Taylor series can be written as: for some . In this case, we say that has a zero of order .      Let's first look at some composite functions involving .     Consider the function and write out its Taylor series.      What is the order of the zero at for the in part (a)?      If , what is the order of the zero at ?       Suppose that .     Explain why you can write       Evaluate the contour integral where is the unit circle traversed in the counterclockwise direction.     "
+  "body": " 3.7. Taylor Series  MTH 401   Here are four common Taylor series we will want to use: Note the last one is the geometric series, and holds only if . All work for complex numbers too!     We can get new power series from old ones. For instance, the Taylor series for , can be found using the series for above and setting .     What do you find for the Taylor series of ?      What is the Taylor series for ?      You can factor out a from to write . What is ?      Suppose that is the unit circle oriented in the counterclockwise direction. Evaluate the contour integral        If , then the Taylor series can be written as: for some . In this case, we say that has a zero of order .      Let's first look at some composite functions involving .     Consider the function and write out its Taylor series.      What is the order of the zero at for the in part (a)?      If , what is the order of the zero at ?       Suppose that .     Explain why you can write       Evaluate the contour integral where is the unit circle traversed in the counterclockwise direction.     "
 },
 {
   "id": "activities-36-3",
@@ -2473,7 +2473,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  We can get new power series from old ones. For instance, the Taylor series for , can be found using the series for above and setting .     What do you find for the Taylor series of ?      What is the Taylor series for ?      You can factor out a `` '' from to write . What is ?      Suppose that is the unit circle oriented in the counterclockwise direction. Evaluate the contour integral     "
+  "body": "  We can get new power series from old ones. For instance, the Taylor series for , can be found using the series for above and setting .     What do you find for the Taylor series of ?      What is the Taylor series for ?      You can factor out a from to write . What is ?      Suppose that is the unit circle oriented in the counterclockwise direction. Evaluate the contour integral     "
 },
 {
   "id": "def-zero-order-k",
