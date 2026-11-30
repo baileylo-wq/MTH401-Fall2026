@@ -40,8 +40,8 @@
   <task>
     <statement>
       <p>
-       If <m>f</m> is a real-valued function (no imaginary component), and also a
-              complex differentiable function, then <m>f</m> is constant.
+       If <m>f</m> is a complex differentiable function and the square
+        of the modulus of <m>f</m> is constant (i.e. <m>|f|^2=constant</m>), then <m>f</m> is constant.
       </p>
     </statement>
   </task>
